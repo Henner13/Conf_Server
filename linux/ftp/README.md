@@ -38,7 +38,7 @@ Ahora es muy simple, buscamos la línea `write_enable=YES` `chroot_local_user=YE
 Una vez cambiado y guardado es muy importante reiniciar el servicio ftp para que se vean los cambios 
 
 ```server
-sudo systemclt restart vsftpd
+sudo systemctl restart vsftpd
 ```
 
 Ya lo único que hay que hacer es meter a los usuarios en el archivo que hemos indicado en `chroot_list_file`.

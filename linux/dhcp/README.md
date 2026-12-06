@@ -44,7 +44,7 @@ sudo apt-get update && sudo apt-get upgrade
 
 Una vez actualizado hay que instalar el paquete del servicio DHCP
 ```bash
-sudo apt-get install isc-dchp-server
+sudo apt-get install isc-dhcp-server
 ```
 ![dhcp 6](capturas/dhcp_6.png)
 Ahora, como lo que quiero es dar servicio DHCP con mi adaptador interno, y no con mi router, es decir, con `enp0s8` vamos a ir al siguiente directorio y listarlo .
