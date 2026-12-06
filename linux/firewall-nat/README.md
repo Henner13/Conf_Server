@@ -1,1 +1,5 @@
-#*🛠️Esta parte está en proceso🛠️*
+# Firewall y NAT en Ubuntu Server
+
+> 🛠️ Esta guía está en construcción.
+
+Estructura prevista: sigue la plantilla [`SERVICE_TEMPLATE.md`](../../templates/SERVICE_TEMPLATE.md).

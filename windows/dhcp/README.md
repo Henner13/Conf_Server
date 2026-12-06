@@ -1,1 +1,5 @@
-#**🛠️Este repositorio está en proceso de construcción**
+# DHCP en Windows Server
+
+> 🛠️ Esta guía está en construcción.
+
+Estructura prevista: sigue la plantilla [`SERVICE_TEMPLATE.md`](../../templates/SERVICE_TEMPLATE.md).
