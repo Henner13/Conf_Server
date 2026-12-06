@@ -1,9 +1,10 @@
 # 🖥️ Conf_Server
 
-Guía práctica y en español para **configurar y administrar los servicios esenciales** de un servidor en **Ubuntu Server** y **Windows Server**. Pensada para estudiantes, técnicos y aficionados que quieren practicar en un laboratorio real.
+Guía práctica y en español para **configurar y administrar los servicios esenciales** de un servidor en **Ubuntu Server**, **RHEL** y **Windows Server**. Pensada para estudiantes, técnicos y aficionados que quieren practicar en un laboratorio real.
 
 ![License](https://img.shields.io/badge/license-MIT-00f0ff?style=flat-square&labelColor=0d0221)
 ![Ubuntu Server](https://img.shields.io/badge/Ubuntu_Server-0d0221?style=flat-square&logo=ubuntu&logoColor=00f0ff)
+![RHEL](https://img.shields.io/badge/RHEL-0d0221?style=flat-square&logo=redhat&logoColor=00f0ff)
 ![Windows Server](https://img.shields.io/badge/Windows_Server-0d0221?style=flat-square&logo=windows&logoColor=ff2a6d)
 ![Docs](https://img.shields.io/badge/docs-ES-ff2a6d?style=flat-square&labelColor=0d0221)
 
@@ -32,18 +33,18 @@ Leyenda: ✅ completo · 🚧 en curso · ⬜ pendiente
 
 > Esta tabla es el panel de estado del proyecto. Actualízala cada vez que termines una guía.
 
-| Servicio | Linux (Ubuntu Server) | Windows Server |
-|:--|:--:|:--:|
-| DHCP | [✅](linux/dhcp/) | [⬜](windows/dhcp/) |
-| DNS | [✅](linux/dns/) | [⬜](windows/dns/) |
-| FTP | [🚧](linux/ftp/) | [⬜](windows/ftp/) |
-| Correo (SMTP, POP3, IMAP) | [🚧](linux/mail/) | [⬜](windows/mail/) |
-| Web (Apache, Nginx / IIS) | [⬜](linux/web/) | [⬜](windows/web-iis/) |
-| SSH | [⬜](linux/ssh/) | [⬜](windows/ssh/) |
-| Firewall y NAT | [⬜](linux/firewall-nat/) | [⬜](windows/firewall-nat/) |
-| Recursos compartidos (Samba, NFS / SMB) | ⬜ | ⬜ |
+| Servicio | Ubuntu Server | RHEL | Windows Server |
+|:--|:--:|:--:|:--:|
+| DHCP | [✅](linux/ubuntu/dhcp/) | [⬜](linux/rhel/dhcp/) | [⬜](windows/dhcp/) |
+| DNS | [✅](linux/ubuntu/dns/) | [⬜](linux/rhel/dns/) | [⬜](windows/dns/) |
+| FTP | [🚧](linux/ubuntu/ftp/) | [⬜](linux/rhel/ftp/) | [⬜](windows/ftp/) |
+| Correo (SMTP, POP3, IMAP) | [🚧](linux/ubuntu/mail/) | [⬜](linux/rhel/mail/) | [⬜](windows/mail/) |
+| Web (Apache, Nginx / IIS) | [⬜](linux/ubuntu/web/) | [⬜](linux/rhel/web/) | [⬜](windows/web-iis/) |
+| SSH | [⬜](linux/ubuntu/ssh/) | [⬜](linux/rhel/ssh/) | [⬜](windows/ssh/) |
+| Firewall y NAT | [⬜](linux/ubuntu/firewall-nat/) | [⬜](linux/rhel/firewall-nat/) | [⬜](windows/firewall-nat/) |
+| Recursos compartidos (Samba, NFS / SMB) | ⬜ | ⬜ | ⬜ |
 
-Más detalle en los índices de [`linux/`](linux/) y [`windows/`](windows/).
+Más detalle en los índices de [`linux/`](linux/) ([Ubuntu](linux/ubuntu/), [RHEL](linux/rhel/)) y [`windows/`](windows/).
 
 ## 🗂️ Estructura del repositorio
 
@@ -58,10 +59,13 @@ Conf_Server/
 │   └── SERVICE_TEMPLATE.md   # Plantilla para cada guía de servicio
 ├── linux/
 │   ├── README.md
-│   └── dhcp/  dns/  ftp/  mail/  web/  ssh/  firewall-nat/   (file-sharing/ pendiente)
+│   ├── ubuntu/
+│   │   └── dhcp/  dns/  ftp/  mail/  web/  ssh/  firewall-nat/
+│   └── rhel/
+│       └── dhcp/  dns/  ftp/  mail/  web/  ssh/  firewall-nat/
 └── windows/
     ├── README.md
-    └── dhcp/  dns/  ftp/  mail/  web-iis/  ssh/  firewall-nat/   (file-sharing/ pendiente)
+    └── dhcp/  dns/  ftp/  mail/  web-iis/  ssh/  firewall-nat/
 ```
 
 Cada carpeta de servicio contiene su propio `README.md` con el paso a paso, y puede incluir:
@@ -73,7 +77,7 @@ Cada carpeta de servicio contiene su propio `README.md` con el paso a paso, y pu
 ## 🧭 Cómo usar esta guía
 
 1. Monta el laboratorio siguiendo [`docs/lab-setup.md`](docs/lab-setup.md).
-2. Elige el sistema (`linux/` o `windows/`) y el servicio que quieres practicar.
+2. Elige el sistema (`linux/ubuntu/`, `linux/rhel/` o `windows/`) y el servicio que quieres practicar.
 3. Sigue la guía paso a paso y realiza las **comprobaciones** del final.
 4. Prueba también el apartado de **seguridad** y de **resolución de problemas**.
 
@@ -94,7 +98,8 @@ Resumen (detalle en [`docs/lab-setup.md`](docs/lab-setup.md)):
 ## 🛣️ Hoja de ruta
 
 - [x] Guías base de servicios en Linux y Windows
-- [ ] Estructura por servicio con plantilla común
+- [x] Estructura por servicio con plantilla común
+- [ ] Guías equivalentes para RHEL (con SELinux y firewalld)
 - [ ] Sección de seguridad y *hardening* en cada servicio
 - [ ] Scripts de instalación en Bash y PowerShell
 - [ ] Comprobaciones y resolución de problemas por servicio
