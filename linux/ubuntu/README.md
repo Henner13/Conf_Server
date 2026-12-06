@@ -1,6 +1,6 @@
 # 🐧 Servicios en Ubuntu Server
 
-Guías de configuración de servicios en **Ubuntu Server**. Las guías nuevas siguen la plantilla [`../templates/SERVICE_TEMPLATE.md`](../templates/SERVICE_TEMPLATE.md).
+Guías de configuración de servicios en **Ubuntu Server**. Las guías nuevas siguen la plantilla [`SERVICE_TEMPLATE.md`](../../templates/SERVICE_TEMPLATE.md).
 
 | Carpeta | Servicio | Estado |
 |:--|:--|:--:|
